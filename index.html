@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Page Title</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <!-- Navigation Menu (same on all pages) -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+
+    <!-- Your page content goes here -->
+    <main>
+        <section class="hero">
+            <img src="images/headshot.jpg" alt="Your Name professional photo">
+            <h1>Welcome to my page! I'm David Trout</h1>
+            <p>This is my website! I am a second year student attending the University of Minnesota - Duluth and I'm pursuing a degree in accounting. I'm having a great time learning to develop software for my MIS class.</p>
+        </section>
+
+        <section class="welcome-video">
+            <h2>Get to Know Me</h2>
+            <video width="800" height="450" controls preload="metadata">
+                <source src="videos/videos:welcome.mp4" type="video/mp4">
+                <source src="videos:welcome.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <p class="video-fallback"></p>
+        </section>
+
+        <section class="hobbies-preview">
+            <h2>My Interests</h2>
+
+            <div class="hobby-card">
+                <img src="images/hobby1.jpg" alt="Description of hobby 1">
+                <h3>Running</h3>
+                <p>I've been a runner for over 10 years and its my biggest passion.</p>
+            </div>
+
+            <div class="hobby-card">
+                <img src="images/hobby2.jpg" alt="Description of hobby 2">
+                <h3>Travel</h3>
+                <p>I'm fortunate to have traveled to a number of places around the globe and I'm eager to explore more.</p>
+            </div>
+
+            <a href="hobbies.html">Learn more about my hobbies →</a>
+        </section>
+    </main>
+
+    <!-- Footer (same on all pages) -->
+    <footer>
+        <p>&copy; 2025 David Trout. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
